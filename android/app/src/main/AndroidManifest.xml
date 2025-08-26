@@ -10,7 +10,7 @@
         <!-- ✅ Added Google Maps API Key -->
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyABWmIgloc1-mmiewKHotIJDcQ-RKxfahM" />
+            android:value="Your Key" />
 
         <activity
             android:name=".MainActivity"
